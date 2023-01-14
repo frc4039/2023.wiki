@@ -1,9 +1,9 @@
 This document contains the CAN IDs for the 2023 robot. The CAN IDs are broken down into subsections in the following manner:
 
 # Master Devices - CAN IDs 0-9
-* RoboRio
-* Power Distribution Hub
-* Pneumatic Hub
+* RoboRio: CANID - 1
+* Power Distribution Hub: short-form name - PDH, CANID - 5
+* Pneumatic Hub: short-form name - PH, CANID - 7
 
 # Drive System - CAN IDs 10-29
 ## SparkMAX Motor Controllers
@@ -34,7 +34,7 @@ This document contains the CAN IDs for the 2023 robot. The CAN IDs are broken do
 * Back Right Encoder: Short-form name - BRE, CANID - 21
 
 # Auxiliary Devices - CAN IDs 30-39
-* Pigeon
+* Pigeon: CANID - 30
 * CanLogger
 * Other
 
