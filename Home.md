@@ -8,26 +8,29 @@ New to 2023, change requests and change freezes will be implemented into the sof
 
 For example, if a change to the code that will affect the driving of the robot is being made, this must be processed through a change request to ensure the change will not affect the robot in a negative way.
 
-More details as to how to submit a change request for code/electrical and what the hierarchy approval process is for different changes can be found HERE
+More details as to how to submit a change request for code/electrical and what the hierarchy approval process is for different changes can be found HERE.
 
-# CANID, DIO Port Number, and Valve information
+# CANID, DIO, PWM, and Valve Mappings
 In order to ease troubleshooting, code debugging, and component replacement/swap, this Wiki acts as the master sheet for all CANIDs, port numbers, valve numbers etc.
 
-When installing any component, or adding code. The CANID/port/valve/etc. **MUST** be added to this wiki first, match in code, and be labeled on the physical device
+When installing any component, or adding code. The CANID/port/valve/etc. **MUST** be added to this wiki first, match in code, and be labeled on the physical device.
 
 ## CANIDs
-For reference of all CANIDs on the 2023 robot see THIS page
+For reference of all CANIDs on the 2023 robot see THIS page.
 
 ## DIO and Sensors 
-For reference of all DIOs and sensor ports see THIS page
+For reference of all DIOs and sensor ports see THIS page.
+
+## PWM
+For reference of all PWM ports see THIS page.
 
 ## Pneumatics
-For reference of all pneumatic valve ports see THIS pags
+For reference of all pneumatic valve ports see THIS page.
 
 # Electrical Schematics
 The electrical schematics for the 2023 Robot live in the EasyEDA software. EasyEDA is a web-based schematic design and management software. It allows the team to have a digital version of the robot’s wiring for reference in troubleshooting and testing.
 
-See the EadyEDA page for more information on how to access the software and use it properly.
+See the EadyEDA section for more information on how to access the software and use it properly.
 
 **NOTE: Schematics are useless if they are not a living document that updates with the robot. It is ESSENTIAL that changes made to the physical robot are also updated in schematics**
 
@@ -39,5 +42,5 @@ To reduce headaches as to what the current gamepad button map is, the GAMEPAD MA
 Any calibration procedures, such as limelight tuning, odemetry tuning, robot characterization, etc. live within this section. Tuning processes should be created as Standard Operating Procedures (SOPs) such that anyone can follow and complete the process. For a complete list of all procedures, see the sidebar.
 
 ## Pre-match & Post-match SOPs
-Essential to the operation of the robot in a competition environment, these pages contain the SOPs that must be preformed pre and post match. Also included in the system check procedure for the 2023 robot.
+Essential to the operation of the robot in a competition environment, these pages contain the SOPs that must be preformed pre and post match. Also included is the system check procedure for the 2023 robot.
 
