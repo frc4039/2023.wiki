@@ -31,5 +31,9 @@
 ## Robot Characterization
 * Drivebase Characterization Parameters
 * Encoder Parameters
+## Competition SOPs
+* Pre-match checklist
+* Post-match checklist
+* Systems Check SOP
 
 
