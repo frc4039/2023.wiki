@@ -18,4 +18,18 @@
 ## References
 * Schematic Standards
 * Changes & Change Requests
+# Controls Documentation
+## Gamepad Button Mapping
+* Driver (Gamepad1)
+* Operator (Gamepad2)
+## Tuning and Calibration SOPs
+* Limelight Tuning SOP
+* * AprilTags
+* * Retroreflective 
+* Pigeon Tuning SOP
+* Encoder Tuning SOP
+## Robot Characterization
+* Drivebase Characterization Parameters
+* Encoder Parameters
+
 
