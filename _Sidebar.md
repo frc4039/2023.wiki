@@ -4,18 +4,21 @@
 * Change Request Approvals
 * Change Request Form
 * Change Freezes
-# Robot Device Mappings
+# Robot Documentation
+## Subsystem Definition
+
+## Robot Device Mappings
 * CANID Mappings
 * DIO Mappings
 * PWM Mappings
 * Pneumatic Mappings
-# Electrical Schematics
-## EasyEDA
+## Electrical Schematics
+### EasyEDA
 * What is EasyEDA
 * How to access EasyEDA
 * EasyEDA workflow
 * EasyEDA version control
-## References
+### References
 * Schematic Standards
 * Changes & Change Requests
 # Controls Documentation
