@@ -6,7 +6,12 @@
 * Change Freezes
 # Robot Documentation
 ## Subsystem Definition
-
+*Drivebase
+*Pivot
+*Telescopic Arm
+*Gripper
+*Intake
+*Faceplant
 ## Robot Device Mappings
 * CANID Mappings
 * DIO Mappings
