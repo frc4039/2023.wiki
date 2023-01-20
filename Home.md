@@ -30,7 +30,7 @@ For reference of all pneumatic valve ports see THIS page.
 # Electrical Schematics
 The electrical schematics for the 2023 Robot live in the EasyEDA software. EasyEDA is a web-based schematic design and management software. It allows the team to have a digital version of the robot’s wiring for reference in troubleshooting and testing.
 
-See the EadyEDA section for more information on how to access the software and use it properly.
+See the EasyEDA section for more information on how to access the software and use it properly.
 
 **NOTE: Schematics are useless if they are not a living document that updates with the robot. It is ESSENTIAL that changes made to the physical robot are also updated in schematics**
 
