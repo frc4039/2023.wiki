@@ -1,0 +1,1 @@
+Page for writing about change freezes
