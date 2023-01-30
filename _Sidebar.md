@@ -1,9 +1,9 @@
 # [Overview](https://github.com/frc4039/2023/wiki)
 # Change Requests & Change Freezes
 * [Change Request Process](https://github.com/frc4039/2023/wiki/Change-Request-Process)
-* Change Request Approvals
-* Change Request Form
-* Change Freezes
+* [Change Request Approvals](https://github.com/frc4039/2023/wiki/Change-Request-Approvals)
+* [Change Request Form](https://github.com/frc4039/2023/wiki/Change-Request-Form)
+* [Change Freezes](https://github.com/frc4039/2023/wiki/Change-Freezes)
 # Robot Documentation
 ## Subsystem Definition
 * Drivebase
