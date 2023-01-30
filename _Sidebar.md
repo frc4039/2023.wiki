@@ -14,9 +14,9 @@
 * [Faceplant](https://github.com/frc4039/2023/wiki/Faceplant)
 ## Robot Device Mappings
 * [CANID Mappings](CANID-Mappings)
-* DIO Mappings
-* PWM Mappings
-* Pneumatic Mappings
+* [DIO Mappings](DIO-Mappings)
+* [PWM Mappings](PWM-Mappings)
+* [Pneumatic Mappings](Pneumatic-Mappings)
 ## Electrical Schematics
 ### EasyEDA
 * What is EasyEDA
