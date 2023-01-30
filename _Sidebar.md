@@ -6,12 +6,12 @@
 * [Change Freezes](https://github.com/frc4039/2023/wiki/Change-Freezes)
 # Robot Documentation
 ## Subsystem Definition
-* Drivebase
-* Pivot
-* Telescopic Arm
-* Gripper
-* Intake
-* Faceplant
+* [Drivebase](https://github.com/frc4039/2023/wiki/Drivebase)
+* [Pivot](https://github.com/frc4039/2023/wiki/Pivot)
+* [Telescopic Arm](https://github.com/frc4039/2023/wiki/Telescopic-Arm)
+* [Gripper](https://github.com/frc4039/2023/wiki/Gripper)
+* [Intake](https://github.com/frc4039/2023/wiki/Intake)
+* [Faceplant](https://github.com/frc4039/2023/wiki/Faceplant)
 ## Robot Device Mappings
 * CANID Mappings
 * DIO Mappings
