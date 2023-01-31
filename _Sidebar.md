@@ -18,7 +18,7 @@
 * [PWM Mappings](PWM-Mappings)
 * [Pneumatic Mappings](Pneumatic-Mappings)
 ## Electrical Schematics
-### [EasyEDA](EasyEDA)
+### EasyEDA
 * [What is EasyEDA](EasyEDA#what-is-easyeda)
 * [How to access EasyEDA](EasyEDA#how-to-access-easyeda)
 * [EasyEDA workflow](EasyEDA#easyeda-workflow)
