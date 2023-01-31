@@ -27,16 +27,16 @@ In order to ease troubleshooting, code debugging, and component replacement/swap
 When installing any component, or adding code. The CANID/port/valve/etc. **MUST** be added to this wiki first, match in code, and be labeled on the physical device.
 
 ### CANIDs
-For reference of all CANIDs on the 2023 robot see THIS page.
+For reference of all CANIDs on the 2023 robot see [THIS](CANID-Mappings) page.
 
 ### DIO and Sensors 
-For reference of all DIOs and sensor ports see THIS page.
+For reference of all DIOs and sensor ports see [THIS](DIO-Mappings) page.
 
 ### PWM
-For reference of all PWM ports see THIS page.
+For reference of all PWM ports see [THIS](PWM-Mappings) page.
 
 ### Pneumatics
-For reference of all pneumatic valve ports see THIS page.
+For reference of all pneumatic valve ports see [THIS](Pneumatic-Mappings) page.
 
 ## Electrical Schematics
 The electrical schematics for the 2023 Robot live in the EasyEDA software. EasyEDA is a web-based schematic design and management software. It allows the team to have a digital version of the robot’s wiring for reference in troubleshooting and testing.
