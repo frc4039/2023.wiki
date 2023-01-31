@@ -28,8 +28,8 @@
 * [Changes & Change Requests](Changes-&-Change-requests)
 # Controls Documentation
 ## Gamepad Button Mapping
-* Driver (Gamepad1)
-* Operator (Gamepad2)
+* [Driver (Gamepad1)](Driver---Gamepad1)
+* [Operator (Gamepad2)](Operator---Gamepad2)
 ## Tuning and Calibration SOPs
 * Limelight Tuning SOP
 * * AprilTags
