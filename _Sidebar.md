@@ -34,14 +34,14 @@
 * [Limelight Tuning SOP](Limelight-Tuning-SOP)
   * [AprilTags](Limelight-Tuning-SOP#AprilTags)
   * [Retroreflective](Limelight-Tuning-SOP#RetroReflective) 
-* Pigeon Tuning SOP
-* Encoder Tuning SOP
+* [Pigeon Tuning SOP](Pigeon-Tuning-SOP)
+* [Encoder Tuning SOP](Encoder-Tuning-SOP)
 ## Robot Characterization
-* Drivebase Characterization Parameters
-* Encoder Parameters
+* [Drivebase Characterization Parameters](Drivebase-Characterization-Parameters)
+* [Encoder Parameters](Encoder-Parameters)
 ## Competition SOPs
-* Pre-match checklist
-* Post-match checklist
-* Systems Check SOP
+* [Pre-match Checklist](Pre-Match-Checklist)
+* [Post-match Checklist](Post-Match-Checklist)
+* [Systems Check SOP](Systems-Check-SOP)
 
 
