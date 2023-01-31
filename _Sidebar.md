@@ -25,7 +25,7 @@
 * [EasyEDA version control](EasyEDA#easyeda-version-control)
 ### References
 * [Schematic Standards](schematic-standards)
-* [Changes & Change Requests](Change-requests)
+* [Changes & Change Requests](Changes-&-Change-requests)
 # Controls Documentation
 ## Gamepad Button Mapping
 * Driver (Gamepad1)
