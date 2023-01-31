@@ -18,11 +18,11 @@
 * [PWM Mappings](PWM-Mappings)
 * [Pneumatic Mappings](Pneumatic-Mappings)
 ## Electrical Schematics
-### EasyEDA
-* What is EasyEDA
-* How to access EasyEDA
-* EasyEDA workflow
-* EasyEDA version control
+### [EasyEDA](EasyEDA)
+* [What is EasyEDA](EasyEDA#what-is-easyeda)
+* [How to access EasyEDA](EasyEDA#how-to-access-easyeda)
+* [EasyEDA workflow](EasyEDA#easyeda-workflow)
+* [EasyEDA version control](EasyEDA#easyeda-version-control)
 ### References
 * Schematic Standards
 * Changes & Change Requests
