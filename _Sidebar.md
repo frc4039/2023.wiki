@@ -32,8 +32,8 @@
 * [Operator (Gamepad2)](Operator---Gamepad2)
 ## Tuning and Calibration SOPs
 * [Limelight Tuning SOP](Limelight-Tuning-SOP)
-* * [AprilTags](Limelight-Tuning-SOP#AprilTags)
-* * [Retroreflective](Limelight-Tuning-SOP#RetroReflective) 
+  * [AprilTags](Limelight-Tuning-SOP#AprilTags)
+  * [Retroreflective](Limelight-Tuning-SOP#RetroReflective) 
 * Pigeon Tuning SOP
 * Encoder Tuning SOP
 ## Robot Characterization
