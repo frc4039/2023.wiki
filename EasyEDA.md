@@ -2,6 +2,6 @@
 
 # How to access EasyEDA
 
-#EasyEDA Workflow
+# EasyEDA Workflow
  
-#EasyEDA Version Control
+# EasyEDA Version Control
