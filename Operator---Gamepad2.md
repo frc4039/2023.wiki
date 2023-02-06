@@ -5,3 +5,7 @@ backButton = zero pivot
 yButton = pivot forward
 
 aButton = pivot back
+
+rightBumper = telescope extend
+
+leftBumper = telescope retract
