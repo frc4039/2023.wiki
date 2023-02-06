@@ -1,6 +1,6 @@
 This page is used for referencing the operator gamepad key mappings
 
-backButton = set zero
+backButton = zero pivot
 
 yButton = pivot forward
 
