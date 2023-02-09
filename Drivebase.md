@@ -8,9 +8,9 @@ Each corner of the robot has a wheel/module. One Neo controls the driving and on
 Each module also has a [CTRE CANcoder](https://store.ctr-electronics.com/cancoder/) to get encoder position.
 
 # BOM
-8 * NEO Brushless Motors
-8 * SparkMax Motor Controller
-4 * CANcoder
+* 8 * NEO Brushless Motors
+* 8 * SparkMax Motor Controller
+* 4 * CANcoder
 
 
 
