@@ -1,11 +1,20 @@
 This page is used for referencing the operator gamepad key mappings
 
-backButton = zero pivot
+Y Button = Retract telescope and move pivot to travel position
 
-yButton = pivot forward
+X Button = Retract telescope and move pivot to cube pickup position (green side)
 
-aButton = pivot back
+A Button = Retract telescope and move pivot to cone pickup position (yellow side)
 
-rightBumper = telescope extend
+B Button = Move pivot to cone scoring position and extend telescope to mid position (press again to extend to far position)
 
-leftBumper = telescope retract
+Left Bumper = Gripper release
+
+Right Bumper = Gripper retrieve
+
+D-Pad Up = Intake extend
+
+D-Pad Down = Intake retract
+
+D-Pad Left = Intake spin
+
