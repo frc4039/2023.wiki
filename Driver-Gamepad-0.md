@@ -1,4 +1,4 @@
-Page for referencing controls mapping of the driver gamepad
+These are the current controls as of 2023-02-25.
 
 | Button       | Action           |
 |--------------|------------------|
