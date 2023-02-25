@@ -47,7 +47,7 @@ See the EasyEDA section for more information on how to access the software and u
 
 # Controls Documentation
 ## Gamepad mapping
-To reduce headaches as to what the current gamepad button map is, the GAMEPAD MAPPING page in this WiKi acts as the official and **UPDATED** version of the button mapping. When changes are made in code to button mapping, this page **MUST** be updated to reflect said changes. This way, anyone can reference the page and operate the robot. Failure to maintain this document and keep it in line with the code base will most certainty lead to headaches and other issues.
+To reduce headaches as to what the current gamepad button map is, the [Driver](https://github.com/frc4039/2023/wiki/Driver-Gamepad-0) and [Operator](https://github.com/frc4039/2023/wiki/Operator-Gamepad-1) pages in this Wiki act as the official and **UPDATED** version of the button mapping. When changes are made in code to button mapping, this page **MUST** be updated to reflect said changes. This way, anyone can reference the page and operate the robot. Failure to maintain this document and keep it in line with the code base will most certainty lead to headaches and other issues.
 
 ## Calibration & Characterization
 Any calibration procedures, such as limelight tuning, odemetry tuning, robot characterization, etc. live within this section. Tuning processes should be created as Standard Operating Procedures (SOPs) such that anyone can follow and complete the process. For a complete list of all procedures, see the sidebar.
