@@ -1,4 +1,4 @@
-This page is used for referencing the operator gamepad key mappings
+These are the current controls as of 2023-02-25.
 
 | Button        | Action                |
 |---------------|-----------------------|
