@@ -46,6 +46,9 @@ See the EasyEDA section for more information on how to access the software and u
 **NOTE: Schematics are useless if they are not a living document that updates with the robot. It is ESSENTIAL that changes made to the physical robot are also updated in schematics**
 
 # Controls Documentation
+## Critical Constants
+### Pivot Offsets
+
 ## Gamepad mapping
 To reduce headaches as to what the current gamepad button map is, the [Driver](https://github.com/frc4039/2023/wiki/Driver-Gamepad-0) and [Operator](https://github.com/frc4039/2023/wiki/Operator-Gamepad-1) pages in this Wiki act as the official and **UPDATED** version of the button mapping. When changes are made in code to button mapping, this page **MUST** be updated to reflect said changes. This way, anyone can reference the page and operate the robot. Failure to maintain this document and keep it in line with the code base will most certainty lead to headaches and other issues.
 
