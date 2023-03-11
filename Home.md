@@ -48,7 +48,11 @@ See the EasyEDA section for more information on how to access the software and u
 # Controls Documentation
 ## Critical Constants
 ### Pivot Offsets
-
+Pivot Offset: 196.5
+Cone Pickup: 127
+Cube Pickup: 132
+Scoring: 50
+Release: 60
 ## Gamepad mapping
 To reduce headaches as to what the current gamepad button map is, the [Driver](https://github.com/frc4039/2023/wiki/Driver-Gamepad-0) and [Operator](https://github.com/frc4039/2023/wiki/Operator-Gamepad-1) pages in this Wiki act as the official and **UPDATED** version of the button mapping. When changes are made in code to button mapping, this page **MUST** be updated to reflect said changes. This way, anyone can reference the page and operate the robot. Failure to maintain this document and keep it in line with the code base will most certainty lead to headaches and other issues.
 
