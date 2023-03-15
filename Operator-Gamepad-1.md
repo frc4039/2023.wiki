@@ -11,5 +11,5 @@ These are the current controls as of 2023-02-25.
 | D-pad Up           | Intake Spin             |
 | Back               | Telescopic Mid          |
 | Start              | Telescopic Far          |
-| Left Stick button  | LED colour yellow: Cone |
-| Right Stick button | LED colour purple: Cube |
+| Left Stick button  | LEDs colour yellow: Cone |
+| Right Stick button | LEDs colour purple: Cube |
