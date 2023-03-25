@@ -44,7 +44,8 @@ This document contains the CAN IDs for the 2023 robot. The CAN IDs are broken do
 * Sensors
 ----------------------------------------------
 **CompBot**
-* Pivot Motor - CANID 40
+* Pivot Left Motor - CANID 40
+* Pivot Right Motor - CANID 42
 * Telescopic TalonFX (Falcon) - CANID 45
 * Tosser Motor - CANID 50
 * Main Intake Motor - CANID 55
